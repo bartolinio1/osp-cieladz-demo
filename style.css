@@ -1,0 +1,42 @@
+/* =====================================================================
+   STYLE NIESTANDARDOWE - OSP KSRG CIELĄDZ
+   ===================================================================== */
+
+/* Animacja obrotu logo OSP podczas zmiany podstron */
+@keyframes spinOspLogo {
+    0% {
+        transform: rotate(0deg) scale(0.95);
+    }
+    50% {
+        transform: rotate(180deg) scale(1.06);
+    }
+    100% {
+        transform: rotate(360deg) scale(0.95);
+    }
+}
+
+.animate-osp-spin {
+    animation: spinOspLogo 1.1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Płynne pojawianie się podstron */
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-transition {
+    animation: fadeInSlide 0.35s ease-out forwards;
+}
+
+/* Subtelny wzór tła w sekcji powitalnej */
+.hero-pattern {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
